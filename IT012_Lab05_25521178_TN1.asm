@@ -1,5 +1,5 @@
 # Ho ten: Le Thi Kim Ngan
-# MSSV: <MSSV>
+# MSSV: 25521178
 
 .data
 prompt: .asciiz "Nhap dien nang (kWh): "
