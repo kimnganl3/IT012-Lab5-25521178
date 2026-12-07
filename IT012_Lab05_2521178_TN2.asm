@@ -1,5 +1,5 @@
 # Ho ten: Le Thi Kim Ngan
-# MSSV: <MSSV>
+# MSSV: 25521178
 
 .data
 msg: .asciiz "Tong ca nam: "
